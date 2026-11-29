@@ -65,6 +65,8 @@
   <url><loc>https://abdullahhak.github.io/jobless/companies/venturedive.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/companies/zameen-com.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/companies/zones.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/127628-staff-senior-software-consultant-data-engineer-evening-10pearls.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/126836-financial-analyst-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/126340-ai-automation-engineer-10pearls.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/125997-territory-sales-supervisor-jazz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/125814-lead-hr-business-partner-services-curemd.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -123,6 +125,7 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/121089-territory-sales-supervisor-jazz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/121080-management-escalation-rca-specialist-jazz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/121070-expert-ai-infrastructure-jazz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/121017-student-affairs-coordinator-genetech-solutions.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/120981-senior-business-intelligence-developer-dpl.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/120764-senior-llm-training-engineer-convo.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/120688-software-developer-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -408,8 +411,6 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/84881-hr-intern-learning-development-pakistan-single-window.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/84836-full-stack-developer-creative-solutions-nayatel.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/84814-risk-analyst-i-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/84736-human-resources-officer-jin-technologies.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/84735-software-engineer-jin-technologies.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/84681-associate-marketing-analyst-dubizzle.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/83986-store-incharge-zameen-com.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/83985-associate-animator-zameen-com.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1353,7 +1354,8 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/3-talent-acquisition-officer-abacus-consulting.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/2-talent-acquisition-officer-abacus-consulting.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/1-talent-sourcer-abacus-consulting.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/121017-student-affairs-coordinator-genetech-solutions.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/84736-human-resources-officer-jin-technologies.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/84735-software-engineer-jin-technologies.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/107281-cnc-vmc-operator-nextbridge.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/98243-sales-executive-nextbridge.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/89499-computer-systems-architect-arm-based-sbc-nextbridge.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>

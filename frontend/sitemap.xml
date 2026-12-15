@@ -14,6 +14,7 @@
   <url><loc>https://abdullahhak.github.io/jobless/prep/notes.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/prep/by-role.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/companies/10pearls.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/companies/360-synergytech.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/companies/7vals.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/companies/abacus-consulting.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/companies/arbisoft.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
@@ -64,8 +65,30 @@
   <url><loc>https://abdullahhak.github.io/jobless/companies/trango-tech.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/companies/venturedive.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/companies/vyro-ai-imagineart.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/companies/wamo-labs.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/companies/zameen-com.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/companies/zones.html</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146182-sales-consultant-zameen-com.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146115-front-desk-receptionist-wamo-labs.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146114-hr-intern-wamo-labs.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146113-accounts-finance-associate-wamo-labs.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146112-full-stack-software-engineer-react-nodejs-wamo-labs.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146111-data-engineer-wamo-labs.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146110-senior-ai-ml-engineer-wamo-labs.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146109-internship-program-django-fastapi-mern-stack-wamo-labs.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146108-fresh-graduates-mern-python-ai-ml-wamo-labs.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146107-business-development-bd-intern-wamo-labs.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146106-business-development-executive-wamo-labs.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146048-business-analyst-tkxel.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/146045-software-engineering-360-synergytech.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/145764-direct-mail-gifting-specialist-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/145659-expert-growth-marketing-ecommerce-jazz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/145652-analyst-a2p-iot-assurance-mat-cover-jazz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/145635-technical-cv-writer-invozone.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/145275-senior-staff-accountant-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/145274-billing-ar-associate-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/145247-senior-sql-server-database-administrator-confiz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/145196-erp-intern-avanceon.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/144631-performance-marketing-specialist-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/144510-implementation-consultant-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/144414-manager-dbss-operations-governance-jazz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -101,7 +124,7 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/139785-senior-functional-consultant-microsoft-dynamics-365-supply-chain-management-10pe.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/139784-senior-solution-architect-10pearls.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/139635-branch-manager-lahore-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/139546-technical-program-analyst-salesforce-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://abdullahhak.github.io/jobless/jobs/139546-technical-program-analyst-ii-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/139444-stream-head-order-management-support-jazz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/139435-head-of-presales-jazz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/139426-expert-business-analyst-jazz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -130,7 +153,6 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/137701-senior-social-media-marketing-specialist-arhamsoft.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/137478-specialist-i-financial-planning-analysis-zones.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/137458-analyst-ii-global-services-finance-zones.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/137334-associate-communication-designer-tkxel.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/137329-associate-videographer-editor-tkxel.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/137295-hr-business-partner-10pearls.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/137294-senior-functional-consultant-microsoft-dynamics-365-finance-operations-f-o-10pea.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -216,7 +238,6 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/129464-content-engineer-invozone.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/129463-community-engagement-manager-invozone.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/129392-video-editor-devsinc.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/129052-senior-sqa-analyst-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/129008-full-stack-developer-level-v-java-react-javascript-mexico-only-confiz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/129005-full-stack-developer-level-iii-java-react-mexico-only-confiz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/128990-digital-marketing-content-specialist-b2b-codup.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -323,7 +344,6 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/112553-delivery-manager-10pearls.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/112538-data-scientist-securiti-veeam.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/112536-assoc-sdet-securiti-veeam.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/112535-assoc-sdet-securiti-veeam.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/112318-devops-engineer-aws-northbay-solutions.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/112307-network-support-engineer-operations-maintenance-nayatel.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/112306-network-support-engineer-operations-maintenance-nayatel.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -587,7 +607,6 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/81953-licensing-advisor-manager-zones.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/81951-presentation-designer-zones.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/81852-senior-backend-engineer-safepay.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/81763-car-sales-officer-peshawar-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/81525-senior-software-engineer-python-devsinc.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/81524-senior-software-engineer-node-js-devsinc.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/81292-senior-qa-engineer-automation-convo.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -604,7 +623,6 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/79333-sales-development-representative-creative-chaos.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/79182-ppc-specialist-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/79181-senior-content-writer-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/79179-trainee-software-developer-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/79177-manager-finance-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/78787-senior-secops-consultant-afternoon-shift-10pearls.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/78650-principal-data-engineer-ii-pakistan-single-window.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -692,8 +710,6 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/63129-client-experience-specialist-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/62823-senior-data-engineer-tkxel.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/62805-ai-lead-ai-architect-tkxel.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/62659-car-sales-officer-faisalabad-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/62209-senior-full-stack-developer-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/62178-senior-account-executive-customer-success-confiz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/61323-junior-financial-analyst-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/60920-diagnostic-technician-service-center-gujranwala-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -889,7 +905,6 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/42869-senior-data-engineer-devsinc.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/41322-technology-program-analyst-ii-support-ai-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/40472-core-banking-functional-specialist-kualitatem.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/40216-associate-inhouse-counsel-contour-software.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/40206-software-engineer-level-iii-front-end-focused-web-ui-react-javascript-costa-rica.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/40152-full-stack-engineer-ii-confiz.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/39888-enterprise-account-manager-ksa-abacus-consulting.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -900,7 +915,6 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/39701-branch-manager-islamabad-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/38804-smb-account-executive-outbound-sales-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/38803-senior-technical-support-engineer-spanish-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/38800-install-coordinator-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/38798-french-speaking-sdr-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/38797-french-speaking-commercial-outbound-account-executive-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/38795-commercial-account-executive-outbound-sales-motive.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -958,7 +972,6 @@
   <url><loc>https://abdullahhak.github.io/jobless/jobs/27599-short-content-creator-karachi-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/27596-senior-product-designer-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/27595-relationship-officer-lahore-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://abdullahhak.github.io/jobless/jobs/27594-relationship-officer-islamabad-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/27593-relationship-officer-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/27591-product-manager-ai-agentic-products-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://abdullahhak.github.io/jobless/jobs/27587-inside-sales-intern-pakwheels.html</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>

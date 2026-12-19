@@ -52,6 +52,14 @@ class NetSolScraper(Scraper):
 
         while url and pages_fetched < MAX_PAGES:
             response = requests.get(url, headers=HEADERS, timeout=REQUEST_TIMEOUT_SECONDS)
+            if response.status_code == 404:
+                # The JobMonster listings page has gone away entirely (confirmed
+                # 2026-12-19: stale job-detail URLs now redirect to a /scam-alert/
+                # page, and no replacement listings page was found anywhere on the
+                # domain). Treat this the same as NetSol's long-standing real
+                # zero-postings state rather than erroring out every single run.
+                logger.info("%s returned 404 - treating as zero open positions", url)
+                break
             response.raise_for_status()
             pages_fetched += 1
 

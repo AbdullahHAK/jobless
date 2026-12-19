@@ -15,17 +15,24 @@ REQUEST_TIMEOUT_SECONDS = 10
 
 # Breezy-hosted careers page. This company hires globally (Argentina,
 # Brazil, Colombia, Dubai, Lahore, Mexico, Uruguay); a role open in
-# several countries at once renders its location as an unresolved
-# "%LABEL_MULTIPLE_LOCATIONS%" template placeholder rather than naming
-# them, so those are skipped entirely rather than guessed at - only
-# postings whose location resolves to the literal, single "Lahore, PK"
-# are kept. robots.txt only disallows a few static-asset paths and
-# AhrefsBot specifically.
+# several countries at once renders its location as "Multiple Locations"
+# (previously an unresolved "%LABEL_MULTIPLE_LOCATIONS%" placeholder, but
+# Breezy's rendering changed - confirmed 2026-12-19), so those are still
+# skipped rather than guessed at. Breezy also changed how single-country
+# Pakistan postings render: some now show "Lahore, Punjab" instead of the
+# old literal "Lahore, PK", and some show the bare country "Pakistan"
+# with no city at all - so postings are kept whenever their location
+# mentions "Lahore" or "Pakistan", rather than matching one exact string.
+# robots.txt only disallows a few static-asset paths and AhrefsBot
+# specifically.
 HEADERS = {
     "User-Agent": "JoblessBot/0.1 (+https://github.com/jobless; job board aggregator for PK software jobs)",
     "Accept": "text/html",
 }
-TARGET_LOCATION = "Lahore, PK"
+
+
+def _is_pakistan_location(location: str) -> bool:
+    return "Lahore" in location or "Pakistan" in location
 
 
 @register
@@ -42,7 +49,8 @@ class StrategicSystemsInternationalScraper(Scraper):
         soup = BeautifulSoup(response.text, "lxml")
         for item in soup.select("li.position"):
             location_el = item.select_one(".location span")
-            if location_el is None or location_el.get_text(strip=True) != TARGET_LOCATION:
+            location = location_el.get_text(strip=True) if location_el else ""
+            if not location or not _is_pakistan_location(location):
                 continue
 
             link_el = item.select_one(".position-details a[href]")
@@ -59,7 +67,7 @@ class StrategicSystemsInternationalScraper(Scraper):
                 Job(
                     title=title_el.get_text(strip=True),
                     company=self.company_name,
-                    location=TARGET_LOCATION,
+                    location=location,
                     apply_link=BASE_URL + href,
                     date_scraped=date.today(),
                 )
